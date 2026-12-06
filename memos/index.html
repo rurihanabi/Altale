@@ -1,0 +1,1979 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<meta name="generator" content="Gridea Pro 1.3.1">
+<title>闪念 - おどロボ</title>
+<link rel="shortcut icon" href="https://blog.thanks.moe/favicon.ico">
+<link href="https://cdn.jsdelivr.net/npm/remixicon@2.2.0/fonts/remixicon.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/animate.css@3.7.2/animate.min.css">
+<link rel="stylesheet" href="https://blog.thanks.moe/media/css/tailwind.css">
+<link rel="stylesheet" href="https://blog.thanks.moe/styles/main.css">
+
+
+    
+
+  <meta name="description" content="因为无论是谁皆愿向他人传达喜爱呀，<br />
+因为无论是谁皆愿为他人喜爱啊。" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/photoswipe.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/default-skin/default-skin.css">
+  <style>
+    .memo-markdown p {
+      margin-bottom: 0.65rem;
+    }
+    .memo-markdown p:last-child {
+      margin-bottom: 0;
+    }
+    .memo-markdown img {
+      display: block;
+      max-width: min(100%, 360px);
+      max-height: 320px;
+      width: auto;
+      height: auto;
+      border-radius: 0.5rem;
+      object-fit: contain;
+      cursor: zoom-in;
+      transition: opacity 0.2s ease;
+    }
+    .memo-markdown img:hover {
+      opacity: 0.92;
+    }
+    .memo-gallery {
+      display: grid;
+      gap: 0.5rem;
+      margin-top: 0.65rem;
+      max-width: 520px;
+    }
+    .memo-gallery.cols-2 {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      max-width: 380px;
+    }
+    .memo-gallery.cols-3 {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+    .memo-gallery .memo-gallery-item {
+      aspect-ratio: 1 / 1;
+      overflow: hidden;
+      border-radius: 0.5rem;
+      background: rgba(0, 0, 0, 0.04);
+    }
+    .memo-gallery img {
+      width: 100%;
+      height: 100%;
+      max-width: none;
+      max-height: none;
+      object-fit: cover;
+      border-radius: 0.5rem;
+    }
+  </style>
+<meta name="description" content="おどロボ的闪念：233 条随手记下的短想法，最近一条写于 2026-12-04：「勇者必须做正确的事，哪怕要承受痛苦。」、「有点厉害 这个时候外面下起了不小的雨 雨水里有很大的灰尘味道 行吧 转身回来用…」等">
+<link rel="canonical" href="https://blog.thanks.moe/memos/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"おどロボ","url":"https://blog.thanks.moe","description":"因为无论是谁皆愿向他人传达喜爱呀，\u003cbr /\u003e\n因为无论是谁皆愿为他人喜爱啊。","potentialAction":{"@type":"SearchAction","query-input":"required name=search_term_string","target":"https://blog.thanks.moe/search?q={search_term_string}"}}</script>
+<meta property="og:title" content="おどロボ">
+<meta property="og:description" content="おどロボ的闪念：233 条随手记下的短想法，最近一条写于 2026-12-04：「勇者必须做正确的事，哪怕要承受痛苦。」、「有点厉害 这个时候外面下起了不小的雨 雨水里有很大的灰尘味道 行吧 转身回来用…」等">
+<meta property="og:url" content="https://blog.thanks.moe/memos/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="おどロボ">
+<meta property="og:image" content="https://blog.thanks.moe/images/avatar.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:url" content="https://blog.thanks.moe/memos/">
+<meta name="twitter:title" content="おどロボ">
+<meta name="twitter:description" content="おどロボ的闪念：233 条随手记下的短想法，最近一条写于 2026-12-04：「勇者必须做正确的事，哪怕要承受痛苦。」、「有点厉害 这个时候外面下起了不小的雨 雨水里有很大的灰尘味道 行吧 转身回来用…」等">
+<meta name="twitter:image" content="https://blog.thanks.moe/images/avatar.png">
+</head>
+<body>
+  <div class="antialiased flex flex-col min-h-screen" id="app">
+
+    <div class="nav py-3 md:py-8 fixed w-full z-10 bg-gray-50 dark:bg-gray-700 transition-all duration-300" :class="{ 'scroll': scrolled }">
+  <div class="flex justify-end px-4">
+    <div class="w-8 h-8 flex justify-center items-center rounded-full md:hidden" @click="showMenu = !showMenu">
+      <i class="ri-close-line" v-show="showMenu"></i>
+      <i class="ri-menu-3-line" v-show="!showMenu"></i>
+    </div>
+  </div>
+  <nav class="max-w-4xl w-full mx-auto text-center flex flex-col md:flex-row justify-center md:block" :class="`${ showMenu ? 'block' : 'hidden' }`">
+    
+      <a href="/" target="" class="py-2 md:py-1 px-4 mx-4 inline-flex transition font-semibold rounded dark:hover:bg-gray-600 hover:bg-gray-200">
+        首页
+      </a>
+    
+      <a href="/post" target="" class="py-2 md:py-1 px-4 mx-4 inline-flex transition font-semibold rounded dark:hover:bg-gray-600 hover:bg-gray-200">
+        博客
+      </a>
+    
+      <a href="/memos" target="" class="py-2 md:py-1 px-4 mx-4 inline-flex transition font-semibold rounded dark:hover:bg-gray-600 hover:bg-gray-200">
+        闪念
+      </a>
+    
+      <a href="/archives" target="" class="py-2 md:py-1 px-4 mx-4 inline-flex transition font-semibold rounded dark:hover:bg-gray-600 hover:bg-gray-200">
+        归档
+      </a>
+    
+      <a href="/tags" target="" class="py-2 md:py-1 px-4 mx-4 inline-flex transition font-semibold rounded dark:hover:bg-gray-600 hover:bg-gray-200">
+        标签
+      </a>
+    
+      <a href="/links" target="" class="py-2 md:py-1 px-4 mx-4 inline-flex transition font-semibold rounded dark:hover:bg-gray-600 hover:bg-gray-200">
+        友链
+      </a>
+    
+      <a href="https://hoshi.thanks.moe/" target="_blank" class="py-2 md:py-1 px-4 mx-4 inline-flex transition font-semibold rounded dark:hover:bg-gray-600 hover:bg-gray-200">
+        关于
+      </a>
+    
+    
+  </nav>
+</div>
+
+
+    <div class="max-w-4xl w-full mx-auto pt-32">
+      <h1 class="text-2xl font-bold pb-8 flex justify-center items-center">闪念</h1>
+      <div class="py-4 shadow-box bg-white dark:bg-gray-600 border-gray-300 rounded-none md:rounded-lg md:mx-0 md:px-0">
+        
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>勇者必须做正确的事，哪怕要承受痛苦。</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-12-04</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>有点厉害 这个时候外面下起了不小的雨 雨水里有很大的灰尘味道 行吧 转身回来用茶水泡方便面了（笑</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-11-26</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>对“生物爹”这个词还挺反感的。。。特别还是从一个mtf嘴里说出来 不觉得意外 但感到不舒服</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-11-25</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>是这样的 我的快烧壶里常年是在煮菊花茶 然后吧 有的时候我会吃泡面 于是经常性的就是用菊花茶来泡泡面……这何尝不是一种消火餐呢（）</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-11-21</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>收拾杂物的时候还找到了上一台手机的手机壳</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-11-18</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>挺好玩一个手机壳的</p>
+<p><img src="/post-images/memos/photo_148@13-11-2026_01-16-53.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-11-13</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>躺在床上听歌的时候查了一下 许嵩今年居然结婚了 爷青结 也很高兴vae终于也结婚了 呜呜</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-11-11</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>他妈了个巴子的现在怎么快递这么老贵</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-11-08</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>每天都会苦恼好一阵晚上吃点啥比较好</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-11-08</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>我为大家带来了新的图</p>
+<p><img src="/post-images/memos/photo_147@05-11-2026_14-37-50.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-11-05</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>所以十一之后真的就没有当年的法定假期了吗</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-11-03</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p><strong>体面</strong></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-10-28</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>体面</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-10-25</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p><img src="/post-images/memos/photo_146@24-10-2026_22-58-54.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-10-24</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>我有点后悔来西安开这个会了</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-10-23</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>好想出去活力四射的到处砸人脑壳！</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-10-21</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>我的博士毕业论文致谢里一定要写段表达自己想家的内容……</p>
+<blockquote>
+<p>笛声悠悠 伴我入梦…<br />
+杨柳新枝 带我回故乡…</p>
+</blockquote>
+<p>读这几句有感。</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-10-14</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>即使玫瑰不叫<strong>玫瑰</strong>，玫瑰依然芳香如是。<br />
+在藏不住的心意面前， <strong>名字</strong> 重要吗？</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-10-05</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>谢谢大家的关心 追加一下后续1:<br />
+今天睡醒之后变得更肿了点 估计是昨天走路走的吧 昨天即使也算减少了移动 但依然走了六千多步 所以肿起来也不意外<br />
+今天没有继续抹消肿止痛酊和喷云南白药气雾剂 因为想了想原理 这俩是活血化瘀的药 并不适用于当下 现在应该还是要消炎和冷敷<br />
+白天没怎么动 上午醒过来之后在床上跑了一下下一篇文章的系统发育 代码能跑通之后远程放到了工位电脑上跑 中午跑男给我带的饭 还帮我把快递取了 买了个手机壳<br />
+本来是想让跑男下楼的时候 去药店买一支扶他林（双氯芬酸二乙胺 一种非甾体抗炎药 非处方药） 我寻思抹一点应该会好很多<br />
+但忽然转念一想 诶 非甾体抗炎药 我还有上一次干细胞捐献剩下的塞来昔布（塞来昔布 一种非甾体抗炎药 处方药 在人粒细胞刺激因子其效果时压制强效副作用的药 可以用来治疗急性疼痛）啊……<br />
+吃完饭之后吃了一粒 然后睡了一觉 醒过来之后疼痛就减轻了大半 也没那么肿了 下午睡得很沉 还做了个梦 梦到我小时候父母去大姑家串门 我和姥姥在家的事情 醒来之后有点恍惚<br />
+跑男又走了 他说走就走 回家了 应该走的时候我还迷迷糊糊答应了一声知道了 他下楼还把垃圾给我扔了 真不错<br />
+我站起来试了试 走路也没那么疼了 但还是尽可能减少移动 收拾了一下桌子和床边 把收拾出来的垃圾拿到楼下扔了 然后去洗澡 洗完澡之后拿了一下外卖 又去买了点方便面之类的方便食品 这样几天不下楼也没问题了<br />
+……啊啊 我想起去年吧 去年十一月有一次很严重的流感来着 那时候也是跑男说跑就跑了 我在寝室发烧了 当时屋里有些泡面 然后有小功率的快烧壶和成桶的饮用水 我记得那时候每天就是起来吃东西 然后喝烧好的水 坐在椅子上就先把水烧上 烧了三天吧 烧得迷迷糊糊的 到第四天也不热了 也清醒了 显然人的自动化脚本还是很好用的……<br />
+总之 一切都好 谢谢关心我的大家 也请务必保重身体</p>
+<p><img src="/post-images/memos/photo_145@01-10-2026_19-46-05.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-10-01</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>呃 从昨天开始 右脚前脚掌底下忽然有一块开始感觉疼 走路都疼 昨天喷了云南白药气雾剂 效果一般 于是今天开始用消肿止痛酊 感觉好了一些<br />
+不过反正十一本来的计划安排就只有写论文 做实验两件事 唯一的麻烦就是去打饭/取外卖/洗澡会费点劲儿<br />
+不过很奇怪啊 没有伤口 几乎没有红肿 也不喝啤酒吃海鲜 所以排除尿酸高这个事儿 拧到/磕到/硌到了？ 我自己也没啥印象 但大概就是起来之后就开始疼<br />
+算了 相当于给自己放休息了 幸好电脑 水 可以很快在屋里做好的吃的都有……老老实实养一养 这期间该干啥干啥就行了</p>
+<p>祝大伙儿国庆节快乐 有条件的陪陪家人或者出去玩玩 没条件的也最起码给自己放松一下吧</p>
+<p><img src="/post-images/memos/photo_144@30-09-2026_18-36-26.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-09-30</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>抽烟喝酒跳芭蕾 嘴歪眼斜流口水</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-09-24</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>虽然形式不太对劲但大概是有了</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-09-23</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>地毯找了花园也找了<br />
+连门口大爷我也都问过了</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-09-22</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>我的License Agreement到底被发哪儿去了</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-09-22</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>尽管我并没有内存危机 但看到一位用户的简介里写了“海内存知己” 第一眼果然还是内存</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-09-20</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>我好像完了 脑子里一直在琵琶曲</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-09-18</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>「運命は残酷だ、されど彼女を恐れるなー」</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-09-17</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>我和我师兄的对话</p>
+<p><img src="/post-images/memos/photo_143@13-09-2026_23-19-00.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-09-13</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>审核真快 昨天下午提交今天就审好了</p>
+<p><img src="/post-images/memos/photo_142@13-09-2026_12-44-33.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-09-13</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>不老梦</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-09-11</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>竟有50关注了。<br />
+谢谢大家，谢谢大家，不胜荣幸。</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-09-08</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>我也曾是那样温良的一个人啊。<br />
+忽然发出了这样的感慨，现在面对以前的自己，大概又觉得愚蠢，又觉得心疼吧。</p>
+<p><img src="/post-images/memos/photo_141@06-09-2026_01-17-12.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-09-06</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>我发现我的频道都快50关注者了 这太匪夷所思了</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-09-03</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>莫失莫忘 常思常忆</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-08-30</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>忽然醒了 放松下来之后身上的擦伤和其他乱七八糟的疼痛会一起来 看了看自己的手和腿 左手上都有不少擦伤 昨天的晚上出去补充了些消耗品 回来就看到怎么左手上都这么多擦伤和血痂……唉</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-08-29</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>还得是无修正啊</p>
+<p><img src="/post-images/memos/photo_140@26-08-2026_16-22-49.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-08-26</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>怎样理解沧海桑田——在这么高的山上能挖出保存成这样的双壳化石</p>
+<p><img src="/post-images/memos/photo_137@26-08-2026_09-59-21.jpg" alt="" /></p>
+<p><img src="/post-images/memos/photo_138@26-08-2026_09-59-21.jpg" alt="" /></p>
+<p><img src="/post-images/memos/photo_139@26-08-2026_09-59-21.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-08-26</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>敲出了完全意料之外的东西——一对昆虫的翅膀</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-08-25</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>又不延长了 27号安心准备回去休息了</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-08-24</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>科考延长了</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-08-23</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>古河道</p>
+<p><img src="/post-images/memos/photo_133@23-08-2026_14-50-19.jpg" alt="" /></p>
+<p><img src="/post-images/memos/photo_134@23-08-2026_14-50-19.jpg" alt="" /></p>
+<p><img src="/post-images/memos/photo_135@23-08-2026_14-50-19.jpg" alt="" /></p>
+<p><img src="/post-images/memos/photo_136@23-08-2026_14-50-19.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-08-23</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>大雨把我们拍回来了 都下冒烟了 不过今天的野外补助依然是正常发的 啊 今天就先这样休息了！</p>
+<p><img src="/post-images/memos/photo_132@22-08-2026_13-44-54.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-08-22</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p><img src="/post-images/memos/photo_130@21-08-2026_23-39-35.jpg" alt="" /></p>
+<p><img src="/post-images/memos/photo_131@21-08-2026_23-39-35.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-08-21</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>鳥よ</p>
+<p><img src="/post-images/memos/photo_128@20-08-2026_21-10-41.jpg" alt="" /></p>
+<p><img src="/post-images/memos/photo_129@20-08-2026_21-10-41.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-08-20</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>不过总体而言风景还是很不错的</p>
+<p><img src="/post-images/memos/photo_125@19-08-2026_23-45-56.jpg" alt="" /></p>
+<p><img src="/post-images/memos/photo_126@19-08-2026_23-45-56.jpg" alt="" /></p>
+<p><img src="/post-images/memos/photo_127@19-08-2026_23-45-56.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-08-19</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>踏勘就是在这地方做一天的足底按摩 哎呦喂我的脚哦</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-08-19</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p><img src="/post-images/memos/photo_123@19-08-2026_07-23-44.jpg" alt="" /></p>
+<p><img src="/post-images/memos/photo_124@19-08-2026_07-23-44.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-08-19</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>一想到睡醒要踏勘我就难受</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-08-18</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>被雨追着跑 围着打</p>
+<p><img src="/post-images/memos/photo_122@14-08-2026_18-53-24.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-08-14</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>欢迎来到 西北<br />
+正在加速驶离马勒戈壁</p>
+<p><img src="/post-images/memos/photo_113@10-08-2026_23-43-10.jpg" alt="" /></p>
+<p><img src="/post-images/memos/photo_114@10-08-2026_23-43-10.jpg" alt="" /></p>
+<p><img src="/post-images/memos/photo_115@10-08-2026_23-43-11.jpg" alt="" /></p>
+<p><img src="/post-images/memos/photo_116@10-08-2026_23-43-11.jpg" alt="" /></p>
+<p><img src="/post-images/memos/photo_117@10-08-2026_23-43-11.jpg" alt="" /></p>
+<p><img src="/post-images/memos/photo_118@10-08-2026_23-43-11.jpg" alt="" /></p>
+<p><img src="/post-images/memos/photo_119@10-08-2026_23-43-11.jpg" alt="" /></p>
+<p><img src="/post-images/memos/photo_120@10-08-2026_23-43-11.jpg" alt="" /></p>
+<p><img src="/post-images/memos/photo_121@10-08-2026_23-43-11.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-08-10</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>野兔 肥硕</p>
+<p><img src="/post-images/memos/photo_110@10-08-2026_23-23-48.jpg" alt="" /></p>
+<p><img src="/post-images/memos/photo_111@10-08-2026_23-23-48.jpg" alt="" /></p>
+<p><img src="/post-images/memos/photo_112@10-08-2026_23-23-48.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-08-10</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>菱角</p>
+<p><img src="/post-images/memos/photo_107@08-08-2026_15-34-48.jpg" alt="" /></p>
+<p><img src="/post-images/memos/photo_108@08-08-2026_15-34-48.jpg" alt="" /></p>
+<p><img src="/post-images/memos/photo_109@08-08-2026_15-34-48.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-08-08</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p><img src="/post-images/memos/photo_105@08-08-2026_00-41-47.jpg" alt="" /></p>
+<p><img src="/post-images/memos/photo_106@08-08-2026_00-41-47.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-08-08</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>螺类化石</p>
+<p><img src="/post-images/memos/photo_103@06-08-2026_15-33-43.jpg" alt="" /></p>
+<p><img src="/post-images/memos/photo_104@06-08-2026_15-33-43.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-08-06</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>沙丘</p>
+<p><img src="/post-images/memos/photo_102@06-08-2026_14-03-41.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-08-06</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>看似纷乱 但其中隐藏着宝贵的信息<br />
+有了这两块标本 这个地方的一种悬而未决的化石总算是冤有头债有主了</p>
+<p><img src="/post-images/memos/photo_100@05-08-2026_23-27-02.jpg" alt="" /></p>
+<p><img src="/post-images/memos/photo_101@05-08-2026_23-27-03.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-08-05</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>精品大叶</p>
+<p><img src="/post-images/memos/photo_99@03-08-2026_18-06-57.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-08-03</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>这地儿真是好热 刚回到信号区不久 一会儿发一下今天敲的精品大叶</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-08-03</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>明天的这个时候我应该已经躺在了青海县城的旅馆床上了</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-08-01</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>扭曲的愿望啊</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-07-29</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>原来玩具总动员5已经出了 可是直觉告诉我 这个大概不会好看……</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-07-27</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>闪闪发光</p>
+<p><img src="/post-images/memos/photo_98@26-07-2026_00-26-39.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-07-26</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>一个其实已经存在了很久的想法 印度歌曲貌似可以在烦躁的时候能让人一定程度的心情好一点</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-07-23</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>新枕头让我睡了莫名其妙的一觉……</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-07-22</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>打扫卫生和整理桌面会让我感到心情愉悦</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-07-21</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>今年我回答了一下 阿根廷是坏的 里奥呦西是坏的 西班牙是好的</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-07-20</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>维持人形好累啊</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-07-19</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>红会寄来了今年的慰问品</p>
+<p><img src="/post-images/memos/photo_97@18-07-2026_11-30-03.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-07-18</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>梦到女友给我洗面奶 坐我身上把我压住然后揉啊揉啊揉啊揉</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-07-15</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>朋友们好 插播一条我的个人劝告<br />
+别买奇形怪状的水果 别买奇怪的水果 别买自己没见过也没听过的水果<br />
+不要太过相信分类学</p>
+<p><img src="/post-images/memos/photo_96@14-07-2026_23-42-06.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-07-14</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>今天晚上就一直在单曲循环这个。我总会想起那句话，也算是警示了我很久的——“<strong>勇者只能做正确的事，哪怕必须承受痛苦。</strong>”我一路走来，遇了不少贵人，得了太多帮助。但即便如此我也会动摇，我做得对吗？会不会我曾经的某个决定做错了，可能我早就可以得到幸福了……？</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-06-27</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>昨天晚上的梦梦到了姥姥，梦到从外面往姥姥的老房子走，我一直扶着她，我们一大家子人慢慢走。今天下午午睡梦到了爸爸妈妈，梦到他们说，宝，来接你回家了……</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-06-27</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>苹果 华为 一大堆国产 都调了价格 啧 坏时代来临了 之前都说今年是最坏的一年 内存涨价 硬盘涨价 电脑涨价 现在是个电子设备都在涨价了</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-06-26</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>是非 恻隐 恭敬 羞辱</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-06-25</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>如果我有罪，应该让我受到实体的惩罚，而不是睡不着躺在床上满脑子都在立体声循环播放张雪峰老师我还记得你</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-06-24</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><blockquote>
+<p>共分秋月，共坐春风。</p>
+</blockquote>
+<p>在给一位隔壁汉化组的朋友写明信片时写了这么一句。化用自《小窗幽记》。这人和我挺意气相投的，便想起这句。</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-06-21</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>M5Pro不懂 但M5Pro会尽可能帮你完成你想做的事……</p>
+<p><img src="/post-images/memos/photo_95@16-06-2026_01-22-31.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-06-16</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>我那遥远的思念变成了蔫蔫的<br />
+香菜</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-06-14</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>正是这些浅薄的理解把我一点一点的拼凑了出来……</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-06-11</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>收一张准考证，带价来</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-06-06</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p><strong>而盒中所藏的宝藏，就是我们共同度过的美好时光。</strong></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-06-05</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>我在等一条鱼<br />
+这条鱼可能今天会来 可能明天会来<br />
+总之这条鱼一定会来</p>
+<p><img src="/post-images/memos/photo_94@31-05-2026_13-44-18.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-05-31</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>我有个在海关卡了快两个月的快递总算是申报完成给我发出来了 急得抓耳挠腮 呃啊 从没感觉快递这么漫长过</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-05-25</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>掌托的部分也是一边两个 幻14这个机器我是真的挺喜欢<br />
+以及就是我很喜欢这种无关紧要但可爱的小装饰的 啧啧 虽然由我用多少有点反差感</p>
+<p><img src="/post-images/memos/photo_93@25-05-2026_18-41-29.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-05-25</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>晚上我要发个我自己电脑的照片 重新贴好膜之后我感觉漂亮的一批 是真不一样<br />
+我第一次看到这个透明贴纸的时候就想弄成这样了 四人小队打游戏 十分的可爱</p>
+<p><img src="/post-images/memos/photo_92@25-05-2026_17-57-50.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-05-25</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>已严肃更换手机壳</p>
+<p><img src="/post-images/memos/photo_91@13-05-2026_21-04-12.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-05-13</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>交通工具免费</p>
+<p><img src="/post-images/memos/photo_90@13-05-2026_10-42-52.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-05-13</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p><img src="/post-images/memos/photo_89@08-05-2026_10-16-21.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-05-08</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>躺着躺着忽然想起了那句 人生如梦 一尊还酹江月</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-05-07</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>感受到了前所未有的巨大压力——2021年的我写的代码似乎比2026年的我写的要好。</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-05-01</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>今天看到的 感觉很可爱</p>
+<p><img src="/post-images/memos/photo_88@30-04-2026_17-17-43.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-04-30</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>昨晚把塔2五个角色的a10都打完了 太牢了 短期内不想再玩了</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-04-29</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>华丽贼终于杀穿了a10</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-04-24</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>本该安排四人的寝室终于在只有一个人的情况下安置了四台电脑</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-04-22</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>可惜必须本人去领，下次回家就可以拿到了。</p>
+<p><img src="/post-images/memos/photo_87@13-04-2026_23-59-31.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-04-13</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>卧槽傻逼京东提前发货了</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-04-13</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p><img src="/post-images/memos/photo_86@09-04-2026_10-37-28.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-04-09</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>哦牛批 在自动售货机买了个鸡腿 用券不说 还给我掉出来两个</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-04-05</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>硬盘盒安全下车</p>
+<p><img src="/post-images/memos/photo_85@05-04-2026_10-21-57.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-04-05</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>意识到自己的勤劳程度简直堪比一根成年香蕉</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-04-02</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>行吧 给宿舍里的路由器升级了一下固件 然后ui就变成这样了</p>
+<p><img src="/post-images/memos/photo_84@29-03-2026_11-17-32.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-03-29</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>我说真的 photoprism的索引速度真的比immich慢了不是一点半点<br />
+两者我都是设置了显卡直通 我记得immich一晚上怎么都扫描完成了 photoprism一晚上。。。二十分之一吗？这代码真是屎山了<br />
+忍一忍 毕竟也只是体验一下</p>
+<p><img src="/post-images/memos/photo_83@29-03-2026_10-34-40.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-03-29</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>执着于理想，纯粹于当下。<br />
+翻以前的照片时忽然看到了这么一句话，不赖。</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-03-22</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>最近压力大的时候总会听/看《世界上最小的小提琴》，也许有时真的犯一次错误——也不会怎么样。<br />
+相反，并不是有人比我更痛苦，我的痛苦就不存在了。再小的痛苦也是痛苦，有人倾听也会好一点。<br />
+哦，请听我演奏世界上最小的小提琴！</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-03-19</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>放纵！<br />
+不过也真是夸张啊……</p>
+<p><img src="/post-images/memos/photo_82@15-03-2026_13-18-09.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-03-15</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>力狼好听</p>
+<p><img src="/post-images/memos/photo_81@15-03-2026_11-43-27.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-03-15</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>歌曲：歌に形はないけれど - 花たん<br />
+专辑：Flower<br />
+#网易云音乐 #flac 大小：41.74MB 1058.91kbps<br />
+音乐ID(可在内联查询使用)：<br />
+<code>网易云音乐27548281</code><br />
+via <a href="https://t.me/music_v1bot">@music_v1bot</a></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-03-15</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>有点感慨，刚才用CD听了一遍花たん的歌に形はないけれど。这是年少时的我非常喜欢的一首歌。现在的我也已经可以熟练的唱出这首歌了……查了一下花たん居然还在活动！</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-03-14</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p><img src="/post-images/memos/photo_80@13-03-2026_20-24-33.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-03-13</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>好幸福<br />
+这不是肉，这是爸爸妈妈的钱jpg</p>
+<p><img src="/post-images/memos/photo_79@13-03-2026_17-47-41.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-03-13</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>现在更换护照和港澳通行证的流程可真是方便。不过也感叹，十年了，这就十年过去了……</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-03-13</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>雨水和灰尘的味道让我感到……宁静。</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-03-13</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>我已启动！</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-03-10</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>杀戮尖塔2的贼简直是太他妈好玩了 比一代的难度简直低了两个档</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-03-10</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>哦宜洗！</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-03-08</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>哦今天可真是一个大洗之日</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-03-08</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>明天晚上的飞机先到河北 免费中转睡一觉 第二天中午到兰州</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-03-03</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>我不需要找个借口也可以发这张图<br />
+我就是想发这张图</p>
+<p><img src="/post-images/memos/photo_77@27-02-2026_20-19-47.jpg" alt="" /></p>
+<p><img src="/post-images/memos/photo_78@27-02-2026_20-19-47.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-02-27</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>话说回来 我其实很长一段时间之前都一直以为蜜雪冰城叫蜜雪冰域来着</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-02-22</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>今年预计的消费：买两条过去买过的盘 组成raid zfs……</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-02-21</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>今天来串门的亲戚带了一个从进门开始就一直在大声哭的小孩<br />
+于是我带上降噪耳机开始播放战国大香蕉歌单</p>
+<p><img src="/post-images/memos/photo_76@17-02-2026_15-36-45.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-02-17</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>卧槽，我跟你们说，HomeAssistant真是太厉害了</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-02-15</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>「您这么怨恨，是不是因为我幸福了？」</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-02-15</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>上个月的野外补助发下来了 给爹买了个我馋了挺久的鼠标 给妈买了个挺新的耳夹式耳机<br />
+不由得感叹 贵还是有贵的道理的 贵从来都不是产品的缺点 贫穷才是我的缺点……<br />
+他们都很满意 这也算是最近少有的令我开心点的事情了<br />
+图为dogtor</p>
+<p><img src="/post-images/memos/photo_75@13-02-2026_14-17-18.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-02-13</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>家里出了点事 会失联一段时间</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-02-04</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>本来想着今晚一口气把手头这东西写完，结果身体先开始抗议了，一阵头晕，我躺下了。大家都早点休息吧，晚安。</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-01-29</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>辛苦你了。</p>
+<p><img src="/post-images/memos/photo_74@27-01-2026_00-08-45.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-01-27</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p><strong>既非风动，亦非幡动，仁者心动。</strong><br />
+这句话令我这几日，嗯，实际从科考中的那几天开始便，思绪万千。</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-01-25</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>凯伊是十分可爱的<br />
+这么可爱的凯伊我甚至有三只<br />
+机甲爱丽丝和凯伊实装这个事儿还是让我感觉有点太爽了</p>
+<p><img src="/post-images/memos/photo_73@24-01-2026_20-17-12.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-01-24</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>西北的一大好事就是操作习惯和东北是差不多的。所以今天第一次尝试了洗这边的澡堂子，还不错，除了价格稍微高了些外，和老家的也差不多。</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-01-24</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>两天的讨论后，我们意识到，我带回来的私货标本的质量远大于正常入库的标本。</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-01-23</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p><img src="/post-images/memos/photo_72@21-01-2026_10-35-07.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-01-21</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>保底触发 比较完整的茎叶 也算漂亮的收官了<br />
+开个好头 收个好尾 今年早早去 明年早早来</p>
+<p><img src="/post-images/memos/photo_70@20-01-2026_11-43-47.jpg" alt="" /></p>
+<p><img src="/post-images/memos/photo_71@20-01-2026_11-43-47.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-01-20</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>蕨类植物<br />
+在这个地方出现很意外 是不太可能出现的东西之一</p>
+<p><img src="/post-images/memos/photo_68@19-01-2026_19-26-13.jpg" alt="" /></p>
+<p><img src="/post-images/memos/photo_69@19-01-2026_19-26-13.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-01-19</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>豆荚</p>
+<p><img src="/post-images/memos/photo_67@19-01-2026_19-21-21.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-01-19</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>因为凯伊和机甲爱丽丝实装了 所以我超级高兴 超级兴奋</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-01-18</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>一个不知名的翅果 正副模 罕见的东西加一</p>
+<p><img src="/post-images/memos/photo_65@18-01-2026_11-06-00.jpg" alt="" /></p>
+<p><img src="/post-images/memos/photo_66@18-01-2026_11-06-00.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-01-18</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>这似乎是一个花<br />
+这个东西很厉害 很罕见</p>
+<p><img src="/post-images/memos/photo_63@17-01-2026_20-10-42.jpg" alt="" /></p>
+<p><img src="/post-images/memos/photo_64@17-01-2026_20-10-42.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-01-17</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>盼头<br />
+盼着结束科考 盼着回家过年</p>
+<p><img src="/post-images/memos/photo_61@17-01-2026_11-59-34.jpg" alt="" /></p>
+<p><img src="/post-images/memos/photo_62@17-01-2026_11-59-34.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-01-17</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>哦对了 明年开始我就要有自己家乡的三免卡了 老家终于把这个政策落实了下来……最大的好处还是老家公交地铁免费坐 以及动物园免费进了……</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-01-16</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>这是我今天看到的最可爱的东西 希望所有人都看看</p>
+<p><img src="/post-images/memos/photo_60@16-01-2026_20-06-24.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-01-16</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>临沧这地方与我犯冲 敲了几天都没什么好东西</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-01-16</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>突发噩耗（没有很严重但很意外的坏消息</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-01-13</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>到了 开始吃饭 但有一说一 这一趟我们住宿条件可以说是大幅提升了……</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-01-13</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>dabazailushanghuaidiaole</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-01-13</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>在老式大巴上已经度过了三小时</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-01-13</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>疑似种子的东西<br />
+这感觉是今天最好的物件了 也是在这里最后一天打到的 收官<br />
+明天就去临沧了 去下一个化石点</p>
+<p><img src="/post-images/memos/photo_59@12-01-2026_15-41-19.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-01-12</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>这个也不是化石 这个是毛毛虫</p>
+<p><img src="/post-images/memos/photo_57@11-01-2026_13-04-50.jpg" alt="" /></p>
+<p><img src="/post-images/memos/photo_58@11-01-2026_13-04-50.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-01-11</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>一个感觉是草本的东西<br />
+可能是芦苇之类的</p>
+<p><img src="/post-images/memos/photo_56@11-01-2026_12-14-57.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-01-11</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>这个不是化石 这个是蠼螋</p>
+<p><img src="/post-images/memos/photo_55@11-01-2026_10-57-56.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-01-11</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>以为没什么用的东西 结果是一个豆荚<br />
+这也是很意外的东西</p>
+<p><img src="/post-images/memos/photo_54@10-01-2026_11-49-55.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-01-10</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>老板说看叶脉和形状应该是个梧桐叶片<br />
+也是第一次在这地方发现<br />
+不错</p>
+<p><img src="/post-images/memos/photo_53@10-01-2026_09-32-25.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-01-10</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>一个螺和一个鳃盖<br />
+今天这个螺不小啊</p>
+<p><img src="/post-images/memos/photo_52@09-01-2026_09-53-19.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-01-09</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>更大块的鳃盖骨</p>
+<p><img src="/post-images/memos/photo_51@08-01-2026_15-04-28.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-01-08</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>鳃盖骨</p>
+<p><img src="/post-images/memos/photo_50@08-01-2026_11-06-36.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-01-08</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>更多的鳍条</p>
+<p><img src="/post-images/memos/photo_49@08-01-2026_11-06-12.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-01-08</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>鱼类化石<br />
+它能提醒你吃一点水产品以保持身体健康</p>
+<p>这是鳍条哦 种类还挺多</p>
+<p><img src="/post-images/memos/photo_48@07-01-2026_17-35-04.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-01-07</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>双壳类化石<br />
+它能帮你抵挡两次伤害</p>
+<p><img src="/post-images/memos/photo_47@07-01-2026_17-28-08.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-01-07</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>螺类化石<br />
+它能帮你抵挡一次伤害</p>
+<p><img src="/post-images/memos/photo_46@07-01-2026_11-45-13.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-01-07</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>到达沧源佤山机场</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-01-06</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>这冲锋衣真是穿对了。到昆明之后脱掉冲锋衣内胆，脱掉棉裤，换拖鞋，完美。这稍微有点下雨，但温度还是挺不错的。</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-01-06</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>兰州高速在这个点可真是一点灯都没有</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-01-06</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>早上7点25的飞机 但兰州市中心离机场大概70km 请问我该几点起床</p>
+<p><img src="/post-images/memos/photo_44@03-01-2026_10-58-01.jpg" alt="" /></p>
+<p><img src="/post-images/memos/photo_45@03-01-2026_10-58-01.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2026-01-03</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>2025的最后一餐</p>
+<p><img src="/post-images/memos/photo_43@31-12-2025_22-17-35.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-12-31</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>好 那么好 1月4号或者5号前往云南 看那边的天气预报 难不成我最好带短袖过去？</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-12-29</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>其实有一说一 感觉实际速度比预期速度快不少 刚才看了一眼是已经到40%了 不过刚开始就是10% 后面会不会越来越慢 或者环节流程不一样也未必可知</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-12-20</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>启动！启动！启动！！！</p>
+<p><img src="/post-images/memos/photo_42@19-12-2025_18-17-44.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-12-19</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>没想到这是个国产游戏来着</p>
+<p><img src="/post-images/memos/photo_41@16-12-2025_13-52-19.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-12-16</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>基本没付出什么代价就能博得更多好感的店家行为</p>
+<p><img src="/post-images/memos/photo_40@15-12-2025_00-21-25.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-12-15</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>躺着躺着忽然想起了这么一段话</p>
+<p>There is more than one way to skin a cat</p>
+<p>And 2 ways to open a portal</p>
+<p>翻译过来大概是</p>
+<p>有时要做成一件事情</p>
+<p>还有第二条路</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-12-08</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>上了一天的党课，考了一晚上的试，在睡前提交了思想汇报。考试期间把衣服都用洗衣液和消毒液洗好了，现在屋里都是令人安心的消毒液味道。</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-12-06</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>这是一件遗物。<br />
+可是现在的我已经不记得这东西要怎么讲了……时间过得真快啊。<br />
+恍惚又难过。</p>
+<p><img src="/post-images/memos/photo_39@23-11-2025_23-54-08.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-11-23</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>恍惚又混乱</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-11-22</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>恍惚</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-11-20</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>室友的闹钟唤醒了我却没能唤醒他</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-11-19</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>生命并不只是呼吸、饮食与交谈，而是不断创造意义，并且从意义中创造更多意义。</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-11-17</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>找到玫瑰和河流刻不容缓！</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-11-16</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>太奇怪了 今天居然有两个广告私信我的bot</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-11-09</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>这种事情还是没有对比就没有伤害啊……我自己独占一个展板多少还是有点实力在的……挠头</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-10-31</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>今天是哭哭雪，准备的还是不充分，明天要有一个15分钟的全英汇报，给硕士和博士讲的。感觉自己还是太菜了，删了很多专有名词和复杂句还是没法流利的演出完。<br />
+哎，哭哭，睡醒八点多就要开始了，我真的还有未来吗……</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-10-30</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>当我的外卖比迷路了的我先来到了我的住处时，我就明白了，原来比起交通堵塞、天气糟糕、出餐速度慢，我的瞬间迷路才是最大的问题。</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-10-14</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>祝大家中秋节快乐。不喜欢吃月饼，所以吃了秋月梨和花冈柚。祝大家身体健康，工作顺利。</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-10-06</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>买了一颗好吃的 柚<br />
+它是一颗粉粉的 柚<br />
+稍微有点胖胖的 柚<br />
+我准备中秋吃的 柚<br />
+买一颗送一盒的 柚<br />
+给它起名为花冈 柚<br />
+嘿嘿真是一颗好 柚<br />
+嘿柚<br />
+今天洗完澡吃盒 柚<br />
+中秋节再享用掉 柚</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-10-04</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>嘶，真不错。土区iCloud涨价到了和其他区基本持平之际，我发现Surge for iOS居然只要400里拉（合人民币68块多）。赶紧续了一年，iCloud也不用开了，准备接下来找个时间把照片全整下来，未来正式使用NAS来备份照片。</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-09-30</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p><strong>如同我夺走你的东西一般，去抢夺别人的东西吧！</strong></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-09-20</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>春色如旧，春风似今。<br />
+江山如画，江山如故。</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-09-17</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>是这样的，这边给的博士生宿舍确实是符合国家标准的（2人间）。<br />
+但是这宿舍是上下铺的……<br />
+但是是两个上下铺，上床下床，一人两个……<br />
+然后我现在和我这个室友，我睡下铺，他睡另一个床的上铺，我们两个斜对……<br />
+这个宿舍应该是拿兰州大学的硕士生宿舍改了之后给我们的，毕竟离兰大很近。房间对两人来说不算小。<br />
+水房和厕所间隔也很近，唯一的缺点就是四楼有点高。</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-09-01</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>离星空最近 离黎明最远</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-08-26</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>无数星星从银河流到我头顶</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-08-26</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>unraid真好用。感慨，解决网络问题之后简直开启了新世界。一个plus+一个pro，两个老授权账户……这东西真好用 感叹</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-08-25</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>那一边是雪山</p>
+<p><img src="/post-images/memos/photo_38@24-08-2025_19-20-10.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-08-24</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>今日好物<br />
+稀有品 完整度极高 细节保留的也非常漂亮<br />
+而且是出现在很特殊的一个层位的东西</p>
+<p>我把你昨天吃完吐泥地里的花甲粉里的花甲给你挖回来了</p>
+<p><img src="/post-images/memos/photo_37@23-08-2025_19-53-55.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-08-23</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>打了个 五角星！</p>
+<p><img src="/post-images/memos/photo_36@22-08-2025_22-31-00.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-08-22</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>如果这美丽的自然风光不是为了出科考<br />
+那该有多好啊<br />
+不过进入个位数倒计时了 就快能休息了 呜呜</p>
+<p><img src="/post-images/memos/photo_30@18-08-2025_23-25-16.jpg" alt="" /></p>
+<p><img src="/post-images/memos/photo_31@18-08-2025_23-25-16.jpg" alt="" /></p>
+<p><img src="/post-images/memos/photo_32@18-08-2025_23-25-16.jpg" alt="" /></p>
+<p><img src="/post-images/memos/photo_33@18-08-2025_23-25-16.jpg" alt="" /></p>
+<p><img src="/post-images/memos/photo_34@18-08-2025_23-25-16.jpg" alt="" /></p>
+<p><img src="/post-images/memos/photo_35@18-08-2025_23-25-16.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-08-18</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>对了 今天上午大概十点多的月亮</p>
+<p><img src="/post-images/memos/photo_29@16-08-2025_22-19-19.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-08-16</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>胸中巨石</p>
+<p><img src="/post-images/memos/photo_27@16-08-2025_21-49-38.jpg" alt="" /></p>
+<p><img src="/post-images/memos/photo_28@16-08-2025_21-49-38.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-08-16</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>今天敲出来的宝贝<br />
+不知道是一个腹足（螺）还是一个桃金娘科的果实<br />
+无论是哪个这个都很稀有</p>
+<p><img src="/post-images/memos/photo_26@15-08-2025_17-27-02.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-08-15</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>虽然没什么道理 也没有什么意义<br />
+但这对现在的我来说却是必要的<br />
+只有荒山没有花 是生活不下去的</p>
+<p><img src="/post-images/memos/photo_25@14-08-2025_21-26-06.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-08-14</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>下山了<br />
+今天敲的东西很多 四五十块杨树叶的化石</p>
+<p><img src="/post-images/memos/photo_24@14-08-2025_15-28-41.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-08-14</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>炎热和干燥。</p>
+<p><img src="/post-images/memos/photo_22@12-08-2025_19-28-27.jpg" alt="" /></p>
+<p><img src="/post-images/memos/photo_23@12-08-2025_19-28-27.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-08-12</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>在阳光下有点闪闪发光的某种桃金娘科的植物，应该是桉树。</p>
+<p><img src="/post-images/memos/photo_20@11-08-2025_16-07-10.jpg" alt="" /></p>
+<p><img src="/post-images/memos/photo_21@11-08-2025_16-07-10.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-08-11</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>被雷雨追着跑。<br />
+南边的天空中是紫外线强度能把人晒伤的大太阳，北边的天空中是裹挟着风雷的强劲雨幕。这就是科考啊。<br />
+最后我们跑过了暴雨和雷电。</p>
+<p><img src="/post-images/memos/photo_19@10-08-2025_21-12-50.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-08-10</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>很小但是很完整的叶子<br />
+现在干了 吹口气的话能看到叶脉<br />
+应该是某种乔木的小叶<br />
+收拾一下未来也可以送人 很小很漂亮<br />
+要是这个也能圈到钱就好了</p>
+<p><img src="/post-images/memos/photo_18@09-08-2025_21-56-09.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-08-09</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>我是你（至少）五百（万）年前失落的莲子～<br />
+中新世（533-2300万年）的莲（右上） 中间能看到一点莲子 那一片圆点都是莲子的化石<br />
+那个时代的莲子都没有现在所想的那么大就是了<br />
+这块也没啥科研价值 我拿回来留着送人的</p>
+<p><img src="/post-images/memos/photo_17@09-08-2025_19-32-51.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-08-09</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>莲<br />
+这个还带了几块没有啥科研价值但是感觉挺好看的 留着以后送人用</p>
+<p><img src="/post-images/memos/photo_16@09-08-2025_00-09-30.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-08-09</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>叹息</p>
+<p><img src="/post-images/memos/photo_14@07-08-2025_20-48-23.jpg" alt="" /></p>
+<p><img src="/post-images/memos/photo_15@07-08-2025_20-48-23.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-08-07</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>今日 无奖竞猜</p>
+<p><img src="/post-images/memos/photo_13@06-08-2025_16-26-26.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-08-06</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>今日的开门红</p>
+<p><img src="/post-images/memos/photo_12@04-08-2025_21-57-44.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-08-04</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>八点整 八点二十 八点四十外面的亮度</p>
+<p><img src="/post-images/memos/photo_9@02-08-2025_20-48-49.jpg" alt="" /></p>
+<p><img src="/post-images/memos/photo_10@02-08-2025_20-48-50.jpg" alt="" /></p>
+<p><img src="/post-images/memos/photo_11@02-08-2025_20-48-50.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-08-02</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>给大伙儿看祁连山脉</p>
+<p><img src="/post-images/memos/photo_8@02-08-2025_15-53-07.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-08-02</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>原来西宁到乌兰这个过程中会经过青海湖，照片里这个就是青海湖……长这样，远远看着像个塑料大棚。</p>
+<p><img src="/post-images/memos/photo_7@02-08-2025_14-33-06.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-08-02</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>老家 郑州 兰州 接着就是去西宁了</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-08-02</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>在吃了一个12寸金枪鱼加很多料的赛百味 两袋奇多 喝了两杯手冲宝矿力之后 我在飞机上逐渐恢复了精神状态 还有十五分钟起飞 看看能不能睡一小觉 估计11点半怎么都能到了？</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-07-31</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>我每次出远门之前都会给我妈妈手机重新贴一张新的曲面屏的UV钢化膜。我们家的人祖传的手机费屏费膜。<br />
+贴好之后这个膜这个靓啊……</p>
+<p>我妈妈的手机是findx6pro刚出的那一年年末换的，这手机当时主打两个地方，一是背面的大漠银月配色，二是一块好屏——亮度在线 颜色细腻 高刷新率。我妈真是当时一眼就相中了。</p>
+<p>16g的RAM 影像 冰龙8gen2之类的可能相对而言都已经是无关紧要的事情了——贴好膜之后在感慨，现在的手机关好广告，弄好设置，多数情况下 不需要折腾 就可以让中年人用得很舒服了。</p>
+<p>这就是科技的进步啊，年轻人有年轻的玩法，中年人也可以不需要费多大力气就满足的用着……多好啊，每次贴完新膜之后都感觉像重获新生一样。</p>
+<p>不过很奇怪的是，我会贴我父母的手机钢化膜，却不会贴我的手机的钢化膜……这也是一种手笨吗，难搞。</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-07-29</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>今天是一个伟大的日子，我终于把自己的nas挂上了公网。<br />
+这一次我觉得可以说花生壳全责了，浪费了很长时间，最后也没有成功。换成公云之后却一次成功。感谢3322，感谢小米，感谢unraid。<br />
+虽然还有很多事情要做，但是有了0到1，从1到10就简单的多了。</p>
+<p><img src="/post-images/memos/photo_6@24-07-2025_13-40-43.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-07-24</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>大地の恵み(Terroir)</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-07-23</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>决定了，今天要去拓展人生新体验——吃胡辣汤。<br />
+吃了胡辣汤、烤包子、还有羊肉烩面。<br />
+一个一个评价吧。先是胡辣汤，有点臭臭的，但又描述不好是哪种臭。糊味？有点像出汗后的衣服的味？介于这两种味道之间的一种感觉。<br />
+我去的这家店应该是挺正宗的，因为想吃一次胡辣汤，是我想了很长时间的一个小任务。看B站上讲的胡辣汤做法，胡辣汤模样，真的都很相似。吃了一口能感受到明显的浓厚味道，有层次——哦，原来这就是胡辣汤！里面有豆皮、木耳、肉、花生、黄花菜，还有一点点碎的粉条。<br />
+这东西对我来说蛮对味的。我吃了半碗，加了点醋之后又吃了另外半碗。配的烤包子，包子已经凉了，但配热的胡辣汤刚刚好。肉馅包子里圆葱不少，肉汁也入了包子面皮，很香。<br />
+羊肉烩面则有点一般。肉不多，很大一层油，可能这就是烩面？这个天气吃有点热气哦……<br />
+吃完确实是出了很多汗，还是很不错的一顿的，该说是扩展人生新体验的一顿吧。我今年除了胡辣汤外，还去尝试吃了一顿俄罗斯菜，也吃了红菜汤。那个说真的，不知道是做法问题，还是我的期望值有点太高了。那红菜汤并没有我想象的好喝，奇怪的酸甜味，感觉像加了很多番茄沙司做出来的东西。我在汤里也没有吃到红菜头。今天胡辣汤那么大的碗不到1/4那么大就要了18块钱，真是奢侈。<br />
+只针对我今年喝了的这个红菜汤吧，有些东西好喝就是好喝，难喝就是难喝，这个就是，好难喝。</p>
+<p><img src="/post-images/memos/photo_5@09-07-2025_14-31-38.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-07-09</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>我的个人网站上有这样一个小部分，写着一段话：</p>
+<p>为什么在仰望星空时， 人会感到幸福？  因为你本身就幸福。 不幸福的人， 日月底下， 也只有孤独而已。</p>
+<p>爱，真是一个长久以来绕不开的话题。</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-06-28</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>一点迷思：看着从高中校门里出来的学生手牵手，但两个人都拿着个点着了的小烟。我感觉这不对劲。</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-06-23</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>#藏品展示<br />
+最近nekopara after上市了，才想起来我还有这东西。左边这套我记得2016年的武汉漫展出的，发行量很少，所以说是藏品。右边这套是2019还是2020来着，当时应该是正好出的nekopara extra？<br />
+值得一提的是左边这套中，右边黄头发那只叫 江城爱。是ComiAI漫展的看板娘吧，也在一些二游中作为联动角色出现。江城 爱——感觉不愧是武汉啊。还有就是Sayori居然还画过这东西，挺难以置信。</p>
+<p><img src="/post-images/memos/photo_4@21-06-2025_10-42-01.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-06-21</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>世界上最有意思的事情之一莫过于这个时期去看高考生卖的书和笔记了。</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-06-14</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><blockquote>
+<p>拾得龙王镜，邀我入蓬莱。</p>
+</blockquote>
+<p>在给别人写明信片时忽然写了这么一句，吃完晚饭这会儿才意识到，沃日，有点感觉喔。</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-06-13</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>我似乎是比起报恩更擅长报怨的猫。</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-05-28</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>一句话段子：十女士曾经在我看世界杯的时候问过哪一边是坏的。</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-05-22</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>我今年换了一把刮胡刀。<br />
+我用过我父亲的旋转式刮胡刀，感觉不太好用，就那种主要部分是一圈圈的刮胡刀。于是我的第一把刮胡刀就买的是往复式刮胡刀。我也用过刀架式的，奈何自己手太笨，时至今日用那种一次性的刀架式刮胡刀，我也必定会见点红。<br />
+我的第一把刮胡刀是大二的时候买的，是博朗的3010S。博朗3系列是入门级产品，花了349块钱，巧的是当时有一个室友买的是博朗3040S，区别只有他的多一个小小的推子。我以前听过一种说法，用剪刀剪胡子，不剪那么短，胡子就不会变硬。现在一想……行吧，有没有依据也不好说。<br />
+我是个挺不修篇幅的人，有点懒，本着舒服就行的原则，倒一直没怎么收拾这些细节。于是啊，这把刮胡刀用着用着，就过去了七年。<br />
+七年啊，七年足以改变很多事情。<br />
+直到去年的年末周围，我感觉到这把刮胡刀的刀头终于是快不行了。已经有清理不到的地方了，我用水也冲不干净。而有些需要很用力地贴到皮肤上才能剃掉。最严重的还是要数，有一次使用的时候，居然给自己人中那一块还削掉了一小块皮肉，出了点血。<br />
+时间过得可真快啊。<br />
+因为也算是人生的新开始吧，我换了一把刮胡刀，这次买的还是博朗的刮胡刀，买了博朗的9617S。博朗9系列就是顶配了。神奇的是，京东叠了国补和以旧换新减了很多钱。回收原来的3010S居然抵扣了158元。太神奇了，相当于191块钱用了七年……而且买新刮胡刀那会儿，京东的以旧换新还是不取走旧品的。相当于白嫖，旧的刮胡刀就这样留在了我手里。<br />
+别说，当时还有点舍不得的。我在收到新刮胡刀那天，把这位陪了我七年的朋友清理得干干净净的。他做得很好，本分工作，没掉过链子，谢谢它。嘿嘿，如果未来真的有一天，我需要应急的时候，换个刀头就可以直接用起来了，多好。<br />
+会在回忆这些事情的时间里感到幸福，我在被好好爱着呢。</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-05-22</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>今晚吃了炸虾 心情很好</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-05-17</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>勇者发现自己并不伟大也不渺小，能做的事情不多，但是如果使出全力的话，救下些什么也并非毫无机会。</p>
+<p><img src="/post-images/memos/photo_3@20-04-2025_23-29-02.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-04-20</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>每次我说出“情况还能再糟糕一些吗”的时候往往情况真的会变得更糟糕</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-03-27</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>和苦力打了75分钟的电话，哇，虽说照顾员工也是老板的责任，但是我是真的能讲啊，草生</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-03-25</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>没睡着，然后起来转了会儿八音盒。因为今天这儿就我一个人。</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-03-23</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>结果躺着躺着把conflux ultra也买了，主要是港区原来128hkd，我以为是148hkd呢。这样一来真是tm把播放器买了个七七八八……哎，就当是支持cheers了吧。</p>
+<p>呃，这样一来，清点一下我有了哪些播放器吧：infuse，senplayer，forward，hamhub，conflux，reflix，fileball，ds cloud，plex。妈的，原来我是傻鸟。</p>
+<p>其实也不然，多数都是不同时期的不同选择而已，我总不能把这么多年前买的plex，fileball再追回来就是了。</p>
+<p>不过反正自己未来也有录制各个软件使用方法的视频的，行吧。</p>
+<p>嗯怎么只扣了122hkd。<br />
+哦原来是我的账户里还有6hkd的剩余。</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-03-21</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>想开一车surge for mac，如果有想上车的朋友可以与我联系。<br />
+开起来了但结果现在就自己用了2车位 甚至有一个还是没迁移完的黑苹果。</p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-03-03</div>
+            </div>
+          
+            <div class="px-8 py-6 border-b border-gray-200 dark:border-gray-700 last:border-b-0 memo-card">
+              <div class="markdown memo-markdown text-gray-700 dark:text-gray-200" v-pre><p>今天App Store港区充值有10%的赠金 于是冲了infuse永久 反正这个不会降价 迟早要买<br />
+不过其实算一笔账下来 港区的infuse pro是788hkd 也就是充值788/1.1=717hkd，我的号上原来有32hkd，我充值了700hkd，然后账户里是802hkd<br />
+那32是之前薅za的羊毛，薅了50港币。<br />
+充值700进去之后汇丰还有0.04%的返现，总的来说会便宜不少（比起国区688rmb）</p>
+<p>总之现在咱家也有infuse pro了，熟悉的朋友如果有需要的也欢迎来和我借号。</p>
+<p><img src="/post-images/memos/photo_1@02-03-2025_20-57-28.jpg" alt="" /></p>
+<p><img src="/post-images/memos/photo_2@02-03-2025_20-57-28.jpg" alt="" /></p>
+</div>
+              <div class="mt-3 text-xs text-gray-500">2025-03-02</div>
+            </div>
+          
+        
+      </div>
+
+      <footer class="py-12 text-center px-4 md:px-0" v-pre>
+  &copy; Love && Peace · Made with ❤️ by <a href="http://hoshi.thanks.moe">Uzume</a>
+</footer>
+
+    </div>
+  </div>
+  <!-- Root element of PhotoSwipe. Must have class pswp. -->
+<div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
+  <!-- Background of PhotoSwipe. 
+        It's a separate element as animating opacity is faster than rgba(). -->
+  <div class="pswp__bg">
+  </div>
+  <!-- Slides wrapper with overflow:hidden. -->
+  <div class="pswp__scroll-wrap">
+    <!-- Container that holds slides. 
+            PhotoSwipe keeps only 3 of them in the DOM to save memory.
+            Don't modify these 3 pswp__item elements, data is added later on. -->
+    <div class="pswp__container">
+      <div class="pswp__item">
+      </div>
+      <div class="pswp__item">
+      </div>
+      <div class="pswp__item">
+      </div>
+    </div>
+    <!-- Default (PhotoSwipeUI_Default) interface on top of sliding area. Can be changed. -->
+    <div class="pswp__ui pswp__ui--hidden">
+      <div class="pswp__top-bar">
+        <!--  Controls are self-explanatory. Order can be changed. -->
+        <div class="pswp__counter">
+        </div>
+        <button class="pswp__button pswp__button--close" title="Close (Esc)"></button>
+        <button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button>
+        <button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button>
+        <!-- Preloader demo http://codepen.io/dimsemenov/pen/yyBWoR -->
+        <!-- element will get class pswp__preloader--active when preloader is running -->
+        <div class="pswp__preloader">
+          <div class="pswp__preloader__icn">
+            <div class="pswp__preloader__cut">
+              <div class="pswp__preloader__donut">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
+        <div class="pswp__share-tooltip">
+        </div>
+      </div>
+      <button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)">
+      </button>
+      <button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)">
+      </button>
+      <div class="pswp__caption">
+        <div class="pswp__caption__center">
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+  <script src="https://cdn.jsdelivr.net/npm/vue/dist/vue.js"></script>
+  <script src="https://blog.thanks.moe/media/scripts/main.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/photoswipe.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/photoswipe@4.1.3/dist/photoswipe-ui-default.min.js"></script>
+  <script>
+    (function () {
+      var pswpElement = document.querySelector('.pswp');
+      var cards = document.querySelectorAll('.memo-markdown');
+
+      function openGallery(imgs, startIndex) {
+        if (!pswpElement || typeof PhotoSwipe === 'undefined') return;
+        var items = [];
+        var pending = imgs.length;
+
+        function launch() {
+          var gallery = new PhotoSwipe(pswpElement, PhotoSwipeUI_Default, items, {
+            index: startIndex,
+            bgOpacity: 0.78,
+            maxSpreadZoom: 3
+          });
+          gallery.init();
+        }
+
+        imgs.forEach(function (img, idx) {
+          var src = img.getAttribute('data-src') || img.src;
+          if (img.complete && img.naturalWidth > 0) {
+            items[idx] = { src: src, w: img.naturalWidth, h: img.naturalHeight };
+            if (--pending === 0) launch();
+          } else {
+            var loader = new Image();
+            loader.onload = function () {
+              items[idx] = { src: src, w: this.naturalWidth || 1200, h: this.naturalHeight || 900 };
+              if (--pending === 0) launch();
+            };
+            loader.onerror = function () {
+              items[idx] = { src: src, w: 1200, h: 900 };
+              if (--pending === 0) launch();
+            };
+            loader.src = src;
+          }
+        });
+      }
+
+      cards.forEach(function (card) {
+        var allImgs = Array.prototype.slice.call(card.querySelectorAll('img'));
+        allImgs.forEach(function (img) {
+          img.setAttribute('loading', 'lazy');
+        });
+
+        // 将同一条闪念内的纯图片段落整理为紧凑网格
+        var imgOnlyPs = Array.prototype.slice.call(card.children).filter(function (el) {
+          if (el.tagName !== 'P') return false;
+          var imgs = el.querySelectorAll('img');
+          if (!imgs.length) return false;
+          var text = (el.textContent || '').replace(/\s+/g, '');
+          return text === '';
+        });
+
+        if (imgOnlyPs.length >= 2) {
+          var gallery = document.createElement('div');
+          var count = 0;
+          imgOnlyPs.forEach(function (p) {
+            count += p.querySelectorAll('img').length;
+          });
+          gallery.className = 'memo-gallery ' + (count === 2 || count === 4 ? 'cols-2' : 'cols-3');
+
+          var anchor = imgOnlyPs[0];
+          anchor.parentNode.insertBefore(gallery, anchor);
+          imgOnlyPs.forEach(function (p) {
+            var pImgs = Array.prototype.slice.call(p.querySelectorAll('img'));
+            pImgs.forEach(function (img) {
+              var item = document.createElement('div');
+              item.className = 'memo-gallery-item';
+              item.appendChild(img);
+              gallery.appendChild(item);
+            });
+            p.parentNode.removeChild(p);
+          });
+        }
+
+        allImgs.forEach(function (img, idx) {
+          img.addEventListener('click', function () {
+            openGallery(allImgs, idx);
+          });
+        });
+      });
+    })();
+  </script>
+<script>console.log("\n%c ✦ Gridea Pro v1.3.1 %c · Theme: rocky-pro v1.1.0 · https://gridea.pro %c\n","color:#fadfa3;background:#111111;padding:9px 14px;border-radius:4px 0 0 4px;font-weight:500;font-size:12px","color:#e05c00;background:#fff3ec;padding:9px 14px;border-radius:0 4px 4px 0;font-size:11px","")</script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html><html><body><pre id="out">pending</pre>
+<iframe id="f" src="/index.html" style="width:375px;height:800px"></iframe>
+<script>
+window.addEventListener('load',function(){
+ var lines=[];
+ try{
+  var w=document.getElementById('f').contentWindow, d=w.document;
+  // 水平溢出检测
+  lines.push('docWidth='+d.documentElement.clientWidth+' scrollWidth='+d.documentElement.scrollWidth);
+  lines.push('horizontalOverflow='+(d.documentElement.scrollWidth>d.documentElement.clientWidth));
+  // 菜单按钮是否可见（md:hidden 在 <768 应显示）
+  var btn=d.querySelector('.md\\:hidden');
+  if(btn){var cs=w.getComputedStyle(btn);lines.push('menuBtn display='+cs.display);}
+  // 导航折叠状态
+  var nav=d.querySelector('nav');
+  if(nav){var ns=w.getComputedStyle(nav);lines.push('nav display='+ns.display+' flexDir='+ns.flexDirection);}
+  // 首页头像尺寸
+  var av=d.querySelector('img.rounded-full');
+  if(av){var r=av.getBoundingClientRect();lines.push('avatar='+Math.round(r.width)+'x'+Math.round(r.height));}
+  // 找出最宽的元素（溢出元凶）
+  var maxW=0,worst='';
+  d.querySelectorAll('body *').forEach(function(e){
+    var r=e.getBoundingClientRect();
+    if(r.width>maxW && r.width>400){maxW=r.width;worst=e.tagName+'.'+(e.className||'').toString().slice(0,60);}
+  });
+  lines.push('widest='+Math.round(maxW)+' '+worst);
+ }catch(e){lines.push('ERR '+e.message);}
+ document.getElementById('out').textContent=lines.join('\n');
+});
+</script></body></html>

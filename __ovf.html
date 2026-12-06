@@ -1,0 +1,19 @@
+<!DOCTYPE html><html><body><pre id="out">pending</pre>
+<iframe id="f" src="/index.html" style="width:375px;height:900px"></iframe>
+<script>
+window.addEventListener('load',function(){
+ var lines=[];
+ try{
+  var w=document.getElementById('f').contentWindow,d=w.document;
+  var vw=d.documentElement.clientWidth;
+  lines.push('viewport='+vw+' scrollWidth='+d.documentElement.scrollWidth);
+  d.querySelectorAll('body *').forEach(function(e){
+    var r=e.getBoundingClientRect();
+    if(r.right>vw+0.5||r.left<-0.5){
+      lines.push('OVF '+e.tagName+' cls="'+(e.className||'').toString().slice(0,70)+'" left='+Math.round(r.left)+' right='+Math.round(r.right)+' w='+Math.round(r.width));
+    }
+  });
+ }catch(e){lines.push('ERR '+e.message);}
+ document.getElementById('out').textContent=lines.slice(0,25).join('\n');
+});
+</script></body></html>
